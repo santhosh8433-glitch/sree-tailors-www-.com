@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Design & Development</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 40px 20px;
+    }
+    nav {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .logo {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: 600;
+    }
+    .hero {
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      margin: 0 0 20px;
+      line-height: 1.1;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      color: #e2e8f0;
+    }
+    .contact-cards {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin: 30px auto 0;
+      max-width: 700px;
+    }
+    .contact-card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: left;
+    }
+    .contact-card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: #dbeafe;
+    }
+    .contact-card a {
+      color: #f8fafc;
+      text-decoration: none;
+      font-size: 1rem;
+      word-break: break-all;
+    }
+    .cta-button {
+      display: inline-block;
+      margin: 30px auto 0;
+      background: #ffffff;
+      color: #2563eb;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 999px;
+      font-weight: bold;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .cta-button:hover {
+      background: #e0f2fe;
+      transform: translateY(-2px);
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+    .intro,
+    .contact-section,
+    .package {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+    .features,
+    .packages {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      margin-bottom: 30px;
+    }
+    .feature-card,
+    .package-card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    .feature-card h3,
+    .package-card h3 {
+      margin-top: 0;
+      color: #1d4ed8;
+    }
+    .process-list {
+      padding-left: 20px;
+      margin: 16px 0 0;
+    }
+    .process-list li {
+      margin-bottom: 12px;
+    }
+    .contact-section a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Website Design Pro | Jishnukumar</div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>Professional website design for your business</h1>
+      <p>Launch a modern, responsive website with custom content, fast delivery, and easy updates. Build your online presence with a complete digital solution.</p>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <h3>Email</h3>
+          <a href="mailto:yourgmail@gmail.com">yourgmail@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <h3>Phone</h3>
+          <a href="tel:9176596287">9176596287</a>
+        </div>
+      </div>
+      <a class="cta-button" href="mailto:yourgmail@gmail.com">Request a Quote</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="intro" id="services">
+      <h2>Website Design & Customization</h2>
+      <p>Need a website that stands out? I create modern, responsive websites that match your style and goals. Every site is built with easy customization in mind, so you can update text, images, and colors without hassle.</p>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <h3>Modern Layout</h3>
+        <p>Clean designs that work on desktop, tablet, and mobile. Your website will look great on every screen size.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Custom Content</h3>
+        <p>Personalized home page, about section, services, and contact information based on your needs.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Easy Updates</h3>
+        <p>Receive a website that is simple to edit. Change text, swap images, and customize colors yourself.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Fast Delivery</h3>
+        <p>Get a complete website quickly, with a professional layout ready for launch in just days.</p>
+      </div>
+    </section>
+
+    <section class="intro" id="process">
+      <h2>How it works</h2>
+      <p>Choose a website package, share your content and preferences, and I will create a customized website for you. After the first delivery, you can request revisions until the design matches your vision.</p>
+      <ul class="process-list">
+        <li>Step 1: Select your website package</li>
+        <li>Step 2: Provide your brand details and content</li>
+        <li>Step 3: Review the design and request changes</li>
+        <li>Step 4: Launch your new website</li>
+      </ul>
+    </section>
+
+    <section class="packages">
+      <div class="package-card">
+        <h3>Starter Package</h3>
+        <p>Perfect for a one-page website with sections for about, services, and contact.</p>
+        <p><strong>Price:</strong> ₹1000</p>
+      </div>
+      <div class="package-card">
+        <h3>Business Package</h3>
+        <p>Includes multiple pages, custom branding, and responsive design for a professional presence.</p>
+        <p><strong>Price:</strong> ₹2000</p>
+      </div>
+      <div class="package-card">
+        <h3>Premium Package</h3>
+        <p>Full website build with advanced features, content support, and launch assistance.</p>
+        <p><strong>Price:</strong> ₹2900</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>Contact</h2>
+      <p>Ready to start? Send your project details and I will build a custom website tailored to your needs.</p>
+      <p>Email: <a href="mailto:yourgmail@gmail.com">yourgmail@gmail.com</a></p>
+      <p>Phone: <a href="tel:9176596287">9176596287</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Website design service – customizable, responsive, and built for your needs.</p>
+  </footer>
+</body>
+</html>
